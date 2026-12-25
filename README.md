@@ -1,49 +1,62 @@
 # Kotlin Lessons (Kotlin Dersleri)
 
-Beginner-friendly Kotlin programming lessons in Turkish, with runnable examples for each topic.
+[![CI](https://github.com/halilozel1903/KotlinDersleri/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/KotlinDersleri/actions/workflows/ci.yml)
+[![Kotlin 2.5.0](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white)](gradle/libs.versions.toml)
+[![JDK 21](https://img.shields.io/badge/JDK-21-437291)](build.gradle.kts)
 
-This project uses **Kotlin 2.4.20**, **Gradle 9.7.1** (wrapper included), the Gradle Kotlin DSL, and a **Java 21** toolchain.
+Eight short Kotlin lessons for people who are new to programming and read Turkish. Each lesson is one file with Turkish comments and output that you can run on its own.
 
-## Requirements
+## Quick start
 
-- [JDK 21](https://adoptium.net/) or newer
-
-## How to run the lessons
-
-The Gradle Wrapper downloads Gradle for you.
+You need [JDK 21](https://adoptium.net/) or newer. The wrapper downloads Gradle and Kotlin.
 
 ```bash
-# Compile every lesson
-./gradlew compileKotlin
-
-# Run the Hello World lesson (default)
-./gradlew run
-
-# Run any lesson by file name (without .kt)
-./gradlew runLesson -Plesson=Variables
-./gradlew runLesson -Plesson=WhenExpressions
-./gradlew runLesson -Plesson=Ranges
-./gradlew runLesson -Plesson=BasicCollections
+git clone https://github.com/halilozel1903/KotlinDersleri.git
+cd KotlinDersleri
+./gradlew -q runLesson -Plesson=NullSafety
 ```
 
-You can also open the project in IntelliJ IDEA and run the `main()` function in any lesson file.
+```text
+Soyadı uzunluğu: 4
+İsim uzunluğu: 5
+Olmayan isim uzunluğu: null
+Olmayan isim: bilinmiyor
+Büyük harfle: HALIL
+!! null değerde hata fırlattı
+```
+
+You can also open the project in IntelliJ IDEA and press the run arrow next to any `main()`.
 
 ## Lessons
 
-Lesson **file names** and Gradle `-Plesson=` keys are in **English**. Comments and sample output in the sources remain in Turkish for learners.
+Follow them from top to bottom. The value for `-Plesson=` is the file name without `.kt`.
 
-| Lesson | File | Topics |
-|--------|------|--------|
-| Hello World | [HelloWorld.kt](src/main/kotlin/HelloWorld.kt) | First program, `print` |
-| Variables | [Variables.kt](src/main/kotlin/Variables.kt) | `var`, `val`, naming |
-| Data types | [DataTypes.kt](src/main/kotlin/DataTypes.kt) | Numeric types, Boolean, Char, String, arrays |
-| Null safety basics | [NullSafety.kt](src/main/kotlin/NullSafety.kt) | Nullable types, `?.`, `!!` |
-| When expressions (2026) | [WhenExpressions.kt](src/main/kotlin/WhenExpressions.kt) | `when`, ranges in branches, expression form |
-| Ranges (2026) | [Ranges.kt](src/main/kotlin/Ranges.kt) | `..`, `until`, `downTo`, `step`, loops |
-| String templates (2026) | [StringTemplates.kt](src/main/kotlin/StringTemplates.kt) | `$`, `${}`, multiline strings |
-| Basic collections (2026) | [BasicCollections.kt](src/main/kotlin/BasicCollections.kt) | `listOf`, `mutableListOf`, `setOf`, `mapOf` |
+| # | Lesson | What you learn |
+|---|--------|----------------|
+| 1 | [HelloWorld](src/main/kotlin/HelloWorld.kt) | The first program, `println` and `print` |
+| 2 | [Variables](src/main/kotlin/Variables.kt) | `var`, `val`, naming rules, type inference |
+| 3 | [DataTypes](src/main/kotlin/DataTypes.kt) | Numbers, `Boolean`, `Char`, `String`, arrays, conversion |
+| 4 | [StringTemplates](src/main/kotlin/StringTemplates.kt) | `$name`, `${expression}`, multiline strings |
+| 5 | [WhenExpressions](src/main/kotlin/WhenExpressions.kt) | `when` with values, ranges and conditions |
+| 6 | [Ranges](src/main/kotlin/Ranges.kt) | `..`, `until`, `downTo`, `step`, loops |
+| 7 | [BasicCollections](src/main/kotlin/BasicCollections.kt) | `listOf`, `mutableListOf`, `setOf`, `mapOf` |
+| 8 | [NullSafety](src/main/kotlin/NullSafety.kt) | Nullable types, `?.`, `?:`, `!!` and why to avoid it |
 
-## Resources
+## Tests
 
+```bash
+./gradlew build
+```
+
+[LessonsTest](src/test/kotlin/LessonsTest.kt) runs every lesson and checks what it prints, so the lessons always match what they teach. GitHub Actions does the same for each change.
+
+## Where to go next
+
+- [LearnKotlinProgramming](https://github.com/halilozel1903/LearnKotlinProgramming): the basics again in English, with more topics
+- [KotlinObjectOrientedProgramming](https://github.com/halilozel1903/KotlinObjectOrientedProgramming): classes, interfaces and delegation
+- [KotlinTutorials](https://github.com/halilozel1903/KotlinTutorials): from the basics to coroutines and serialization
 - [Kotlin documentation](https://kotlinlang.org/docs/home.html)
-- [Getting started with Kotlin](https://kotlinlang.org/docs/getting-started.html)
+
+## Support
+
+If these lessons help you, you can [buy me a coffee](https://www.buymeacoffee.com/halilozel1903).

@@ -1,52 +1,47 @@
-
-
 fun main() {
 
-    var age : Byte = 23
-    var number1 : Short = 31000
-    var number2 : Int = 222222
-    var number3 : Long = 12345L
-    var number4 : Float = 1122.55F
-    var number5 : Double = 535353.789
+    // Tam sayılar
+    val age: Byte = 23           // -128..127
+    val number1: Short = 31000   // -32768..32767
+    val number2: Int = 222222
+    val number3: Long = 12345L
 
-    println(age)
-    println(number1)
-    println(number2)
-    println(number3)
-    println(number4)
-    println(number5)
+    println("Byte: $age")
+    println("Short: $number1")
+    println("Int: $number2")
+    println("Long: $number3")
 
 
-    var newNumber = number4.toInt()
+    // Ondalıklı sayılar
+    val number4: Float = 1122.55F
+    val number5: Double = 535353.789
 
-    println("New number : "+newNumber)
+    println("Float: $number4")
+    println("Double: $number5")
 
+
+    // Tip dönüşümü: toInt() ondalık kısmı atar, yuvarlamaz.
+    val newNumber = number4.toInt()
+    println("Float -> Int: $newNumber")
 
 
     // Boolean
-
-    var kucukMu = 3>5
-
-    println(kucukMu)
+    val kucukMu = 3 < 5
+    println("3, 5'ten küçük mü? $kucukMu")
 
 
-    // char
-
-    var karakterim = 'G'
-    println(karakterim)
-
-
-    // string
-
-    var schoolname = "Atatürk Üniversitesi"
-    println(schoolname)
+    // Char: tek karakter, tek tırnak ile yazılır
+    val karakterim = 'G'
+    println("Char: $karakterim")
 
 
-    // array
+    // String: metin, çift tırnak ile yazılır
+    val schoolName = "Atatürk Üniversitesi"
+    println("String: $schoolName")
 
-    var tekDiziler = arrayOf(1,3,5,7,9)
 
-    println(tekDiziler[0])
-
-    println(tekDiziler.size)
+    // Array: boyutu sabit dizi, ilk elemanın indeksi 0'dır
+    val tekSayilar = arrayOf(1, 3, 5, 7, 9)
+    println("İlk eleman: ${tekSayilar[0]}")
+    println("Dizi boyutu: ${tekSayilar.size}")
 }

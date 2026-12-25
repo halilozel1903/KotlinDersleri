@@ -1,31 +1,29 @@
 fun main() {
 
+    // Değişken adı sayı ile başlayamaz ve boşluk içeremez.
+    // Birden çok kelime camelCase ile yazılır. (Örn: nameSurname)
+    // Adın ortasında ya da sonunda rakam kullanılabilir. (Örn: number1)
+    // ü, ç, ı, ö gibi harfler hata vermez ama kullanılması önerilmez.
 
-    // ü,Ü,ç,Ç,İ,ö,Ö - harfleri kullanmamız önerilmiyor, hata vermez.
-    // degisken tanımlarken sayı ile başlanmaz.
-    // degisken tanımlanmasında bosluk bırakılmadan tanım yapılır. (Örn : name_surname)
-    // degisken sonunda ya da ortasında rakam kullanılabilir.
-    // val tipi değişkenler değiştirilemezler.
-    // var tipi değişkenler güncellenebilir.
+    // var ile tanımlanan değişken güncellenebilir.
+    var age = 23 // Int
+    println("Benim yaşım: $age")
 
-
-
-    var age = 23 // int
-
-    println("Benim yasim : "+ age)
+    age = 24 // değeri güncellendi
+    println("Yeni yaşım: $age")
 
 
-    age = 24 // degeri guncellendi.
-
-
+    // val ile tanımlanan değişken bir daha değiştirilemez.
     val pi = 3.14 // Double
-
-    println("Pi : "+pi)
-
+    println("Pi: $pi")
 
     val name = "Halil" // String
+    println("İsim: $name")
+
+    // name = "Enes" // Hata: val yeniden atanamaz.
 
 
-    println("Name : "+name)
-
+    // Tip çoğu zaman yazılmaz, istenirse açıkça belirtilir.
+    val year: Int = 2026
+    println("Yıl: $year")
 }

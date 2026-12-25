@@ -1,5 +1,6 @@
 fun main() {
 
-    // First app - Hello World
-    print("Hello World !!!")
+    // İlk program - Hello World
+    // println satır sonuna geçer, print aynı satırda kalır.
+    println("Hello World !!!")
 }
