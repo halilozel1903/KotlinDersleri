@@ -7,6 +7,14 @@ kotlin {
     jvmToolchain(21)
 }
 
+dependencies {
+    testImplementation(kotlin("test"))
+}
+
+tasks.test {
+    useJUnitPlatform()
+}
+
 application {
     mainClass.set("HelloWorldKt")
 }
@@ -22,4 +30,9 @@ tasks.register<JavaExec>("runLesson") {
 
 tasks.named<JavaExec>("run") {
     standardInput = System.`in`
+}
+
+// Turkish letters print correctly on every system.
+tasks.withType<JavaExec>().configureEach {
+    jvmArgs("-Dstdout.encoding=UTF-8")
 }
