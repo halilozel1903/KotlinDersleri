@@ -16,14 +16,7 @@ cd KotlinDersleri
 ./gradlew -q runLesson -Plesson=NullSafety
 ```
 
-```text
-Soyadı uzunluğu: 4
-İsim uzunluğu: 5
-Olmayan isim uzunluğu: null
-Olmayan isim: bilinmiyor
-Büyük harfle: HALIL
-!! null değerde hata fırlattı
-```
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q runLesson -Plesson=NullSafety">
 
 You can also open the project in IntelliJ IDEA and press the run arrow next to any `main()`.
 
